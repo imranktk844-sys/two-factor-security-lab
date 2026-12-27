@@ -1,0 +1,23 @@
+test_anonymous_denied (test_lab.SecurityTests.test_anonymous_denied) ... ok
+test_csrf (test_lab.SecurityTests.test_csrf) ... ok
+test_expired_factor (test_lab.SecurityTests.test_expired_factor) ... ok
+test_factor_rate_limit (test_lab.SecurityTests.test_factor_rate_limit) ... ok
+test_http_flow (test_lab.SecurityTests.test_http_flow) ... ok
+test_invalid_factor (test_lab.SecurityTests.test_invalid_factor) ... ok
+test_logout_revokes (test_lab.SecurityTests.test_logout_revokes) ... ok
+test_password_hash (test_lab.SecurityTests.test_password_hash) ... ok
+test_password_only_denied (test_lab.SecurityTests.test_password_only_denied) ... ok
+test_password_rate_limit (test_lab.SecurityTests.test_password_rate_limit) ... ok
+test_password_wrong (test_lab.SecurityTests.test_password_wrong) ... ok
+test_reused_factor_denied (test_lab.SecurityTests.test_reused_factor_denied) ... ok
+test_session_expiry (test_lab.SecurityTests.test_session_expiry) ... ok
+test_totp_known_vector (test_lab.SecurityTests.test_totp_known_vector) ... ok
+test_unknown_denied (test_lab.SecurityTests.test_unknown_denied) ... ok
+test_unknown_user (test_lab.SecurityTests.test_unknown_user) ... ok
+test_valid_factor (test_lab.SecurityTests.test_valid_factor) ... ok
+test_weak_password_rejected (test_lab.SecurityTests.test_weak_password_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 2.882s
+
+OK
